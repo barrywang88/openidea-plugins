@@ -18,4 +18,4 @@ sha256 = "9ee3a962f15e39de745c351315d087883bd8971cbf98bbda27e17863114a180a"
 [[versions]]
 version = "0.1.13"
 package = "https://github.com/barrywang88/openidea-arthas-plugin/releases/download/v0.1.13/io.github.barrywang.arthas-0.1.13.oiplugin"
-sha256 = "e11417dd0ce58ffe51cf3c2a0c0bc0ee661dd5f0e37627b48ed2d344e397a19f"
+sha256 = "bd75519ff29de3230a894a5b7c939bce0b6a185423841c04d7bd894843203f66"
